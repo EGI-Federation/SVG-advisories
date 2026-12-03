@@ -1,6 +1,6 @@
 ---
 title: Advisory-EGI-SVG-2026-60
-permalink: /Advisory-EGI-SVG-2026-69
+permalink: /Advisory-EGI-SVG-2026-60
   
 ---
 
