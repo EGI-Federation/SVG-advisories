@@ -19,8 +19,8 @@ Date:       2026-11-09
 
 ## DESCRIPTION
 
-A flaw in the Linux kernel UDP socket code may allow a local attacker 
-to achieve privilege escalation [R 1] [R 2]. At the time of writing, 
+A flaw in the Linux kernel UDP socket code may allow a local attacker  
+to achieve privilege escalation [R 1] [R 2]. At the time of writing,  
 no exploit code has been published yet, as far as we are aware. 
 
 
