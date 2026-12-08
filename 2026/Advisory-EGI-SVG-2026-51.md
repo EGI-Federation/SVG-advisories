@@ -115,7 +115,7 @@ Example instructions for a persistent mitigation are provided in [R 10].
 
 ## STATUS OF THIS ADVISORY
 
-_TLP:CLEAR information - Unimited distribution_ 
+_TLP:CLEAR information - Unlimited distribution_ 
 
 https://advisories.egi.eu/Advisory-EGI-SVG-2026-51
 
