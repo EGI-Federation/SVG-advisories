@@ -17,6 +17,9 @@ A guide to the risk categories is available at
 
 | Date                          | Title                                                           | Contents/Link                                                         | CVE(s) (if applicable) |
 | ------------------------------| --------------------------------------------------------------- | --------------------------------------------------------------------- | --------------         |
+| 2026-11-09 Updated 2026-12-08 |  [EGI-SVG-2026-52] HIGH risk Linux kernel UDP socket vulnerability | [Advisory-EGI-SVG-2026-52](./2026/Advisory-EGI-SVG-2026-52.md)    | CVE-2026-98276 |
+| 2026-11-01 Updated (multiple) |  [EGI-SVG-2026-51] CRITICAL risk Linux kernel IPv4 vulnerability   | [Advisory-EGI-SVG-2026-51](./2026/Advisory-EGI-SVG-2026-51.md)    |  CVE-2026-98432 |
+| 2026-10-23 Updated (multiple) |  [EGI-SVG-2026-50] CRITICAL risk Linux kernel “skb_zerocopy” vulnerability | [Advisory-EGI-SVG-2026-50](./2026/Advisory-EGI-SVG-2026-50.md)    |CVE-2026-99284 |
 | 2026-10-23 Updated 2026-11-25 |  [EGI-SVG-2026-49] HIGH risk Linux kernel "pwnescape" vulnerability | [Advisory-EGI-SVG-2026-49](./2026/Advisory-EGI-SVG-2026-49.md)    | CVE-2026-99999 |
 | 2026-10-15 Updated 2026-11-17 |  [EGI-SVG-2026-48] HIGH risk Linux kernel "vghost" vulnerability | [Advisory-EGI-SVG-2026-48](./2026/Advisory-EGI-SVG-2026-48.md)       | CVE-2026-74580 |
 | 2026-10-01 Updated 2026-11-03 |  [EGI-SVG-2026-47] HTCondor Software Suite (HTCSS) security vulnerability  | [Advisory-EGI-SVG-2026-47](./2026/Advisory-EGI-SVG-2026-47.md)        | N/A |
