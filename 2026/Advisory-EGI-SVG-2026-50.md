@@ -9,6 +9,9 @@ redirect_from:
 
 # CRITICAL risk Linux kernel "skb_zerocopy" vulnerability
 
+Updated:    2026-12-08 
+- made public
+
 Updated:    2026-11-26 (not sent)
 - Fix for Rocky Linux 8 retrospectively listed in [R 4]
 
@@ -143,7 +146,7 @@ Minor updates may be made without re-distribution to the sites.
     https://creativecommons.org/licenses/by/4.0/ and
     the EGI (https://www.egi.eu/) Software Vulnerability Group 
     must be credited.
------------------------------
+---
 
 Comments or questions should be sent to
 	svg-rat at mailman.egi.eu
