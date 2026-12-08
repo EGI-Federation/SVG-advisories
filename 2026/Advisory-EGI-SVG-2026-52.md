@@ -11,6 +11,9 @@ redirect_from:
 Update:     2026-12-08 
  - made public
 
+Update:     2026-11-20 (added retrospectively)
+- Rocky Linux fixes available from their security repositories [R 8]
+
 Update:     2026-11-11 (not sent)
 - AlmaLinux fixes available from their stable repositories [R 2]
 
@@ -96,6 +99,7 @@ See [R 99] for further details, and other information on SVG.
 - [R 5] <https://ubuntu.com/security/CVE-2026-98276>
 - [R 6] <https://errata.build.resf.org/>  (Rocky Linux)
 - [R 7] <https://errata.almalinux.org/>  (AlmaLinux)
+- [R 8] <https://rockylinux.org/news/2026-11-20-cve-updates>
 
 - [R 99] <https://confluence.egi.eu/display/EGIBG/SVG+Advisories>
 
