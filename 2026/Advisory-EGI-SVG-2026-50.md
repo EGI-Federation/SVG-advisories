@@ -127,9 +127,7 @@ Sites may also want to keep those mitigations active.
 
 ## STATUS OF THIS ADVISORY
 
-_TLP:AMBER information - Limited distribution_ 
-
-This advisory will be made public on or after 2026-11-23 at
+_TLP:CLEAR information - Unlimited distribution_ 
 
 https://advisories.egi.eu/Advisory-EGI-SVG-2026-50
 
