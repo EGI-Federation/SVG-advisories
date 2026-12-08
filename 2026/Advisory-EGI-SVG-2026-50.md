@@ -39,20 +39,20 @@ Date:       2026-10-23
 
 ## DESCRIPTION
 
-A flaw in the Linux kernel's networking stack may allow a local attacker to
+A flaw in the Linux kernel's networking stack may allow a local attacker to  
 overwrite any readable file and thereby achieve privilege escalation [R 1].
 
 It has been labeled "ZDI-CAN-33367" by the reporting organization [R 1] [R 2].
 
-At the time of writing, kernel patches are not readily available and we
+At the time of writing, kernel patches are not readily available and we  
 therefore advise mitigation to be applied urgently, as detailed below.
 
 **NOTE:**
 
-All running resources MUST be either patched or have mitigation
+All running resources MUST be either patched or have mitigation  
 in place or affected services disabled by 2026-11-01, 00:00 UTC.
 
-Sites failing to act or respond to requests from the EGI CSIRT team
+Sites failing to act or respond to requests from the EGI CSIRT team  
 risk site suspension [R 98].
 
 
@@ -69,18 +69,18 @@ CVSSv3 Score:
 
 ## ACTIONS REQUIRED/RECOMMENDED
 
-Sites are advised to update as soon as possible the Linux kernel on hosts
-giving access to unprivileged users directly or through guest VMs, e.g. 
-grid worker nodes, container hosts, notebook servers and CI runners.
+Sites are advised to update as soon as possible the Linux kernel on hosts  
+giving access to unprivileged users directly or through guest VMs, e.g.   
+grid worker nodes, container hosts, notebook servers and CI runners.  
 
-An extra reason for sites to **update** the kernel to the latest version
-is that **many** other vulnerabilities have been fixed in recent weeks
+An extra reason for sites to **update** the kernel to the latest version  
+is that **many** other vulnerabilities have been fixed in recent weeks  
 and recent days, for some of which exploits may also still be published. 
 
-At the time of writing, fixed kernels are not readily available at all
+At the time of writing, fixed kernels are not readily available at all  
 and we therefore advise sites to apply the mitigation detailed below.
 
-Please check the references listed at the bottom of this advisory for your
+Please check the references listed at the bottom of this advisory for your  
 distribution(s), update and reboot affected systems as soon as feasible.
 
 
@@ -93,11 +93,11 @@ echo "user.max_net_namespaces = 0"  > /etc/sysctl.d/92-max_net_namespaces.conf
 sysctl -p /etc/sysctl.d/92-max_net_namespaces.conf
 ```
 
-Sites are strongly advised to keep that mitigation active even when a
-kernel is being used in which the given vulnerability has been fixed,
+Sites are strongly advised to keep that mitigation active even when a  
+kernel is being used in which the given vulnerability has been fixed,  
 as it will likely help protect against further such vulnerabilities!
 
-As a temporary, incomplete alternative, various kernel modules
+As a temporary, incomplete alternative, various kernel modules  
 can be blocked to prevent the published exploit from working:
 
 ```
