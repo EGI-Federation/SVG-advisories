@@ -52,7 +52,7 @@ CVSSv3 Score:
 
 ## ACTIONS REQUIRED/RECOMMENDED
 
-Sites are advised to update as soon as possible the Linux kernel on any 
+Sites are advised to update as soon as possible the Linux kernel on any  
 affected host, in particular on hosts facing the Internet.
 
 An extra reason for sites to **update** the kernel to the latest version  
