@@ -56,8 +56,8 @@ Sites are advised to update as soon as possible the Linux kernel on any
 affected host, in particular on hosts facing the Internet.
 
 An extra reason for sites to **update** the kernel to the latest version  
-is that **many** other vulnerabilities have been fixed in recent weeks 
-and recent days, for some of which exploits may also still be published. 
+is that **many** other vulnerabilities have been fixed in recent weeks  
+and recent days, for some of which exploits may also still be published.  
 
 At the time of writing, fixed kernels are available for few distributions  
 and we therefore advise sites to apply the mitigation detailed below.
