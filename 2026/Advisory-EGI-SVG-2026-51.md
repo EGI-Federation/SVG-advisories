@@ -10,6 +10,9 @@ redirect_from:
 
 # CRITICAL risk Linux kernel IPv4 vulnerability
 
+Update:     2026-12-08
+- Made public
+
 Update:     2026-11-02
 * Fixes have been released for RHEL 8, 9 and 10 [R 2]
   * kernel-6.12.0-211.72.1.el10_2
@@ -131,7 +134,7 @@ Minor updates may be made without re-distribution to the sites.
     https://creativecommons.org/licenses/by/4.0/ and
     the EGI (https://www.egi.eu/) Software Vulnerability Group 
     must be credited.
------------------------------
+----
 
 
 Comments or questions should be sent to
