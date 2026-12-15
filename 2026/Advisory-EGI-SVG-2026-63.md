@@ -5,7 +5,7 @@ permalink: /Advisory-EGI-SVG-2026-63
 
 ---
 
-**Advisory EGI-SVG-2026-63 is either not released or not public yet**
+**Advisory EGI-SVG-2026-63 is not public yet**
 
 When it is it will be here.
 
